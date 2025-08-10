@@ -64,4 +64,11 @@
 ## Step 12: Now, we need to run few more scripts to build data dictionary views.
 <img width="368" height="50" alt="image" src="https://github.com/user-attachments/assets/46c4b090-599a-4af7-8a02-cda0ebdbbdb0" />
 <img width="357" height="30" alt="image" src="https://github.com/user-attachments/assets/42d416df-e659-4611-8106-6756d8ced325" />
+<img width="347" height="32" alt="image" src="https://github.com/user-attachments/assets/f308fb6f-13fe-4353-a671-efe55974d71a" />
+
+## Now, at last running optional script, for that we must be in SYSTEM user.
+<img width="302" height="73" alt="image" src="https://github.com/user-attachments/assets/33d9c35a-4b18-4133-94a1-0c7247cb83f7" />
+<img width="362" height="30" alt="image" src="https://github.com/user-attachments/assets/871daa47-4760-4fe2-98b7-b84843c708d5" />
+
+
 
