@@ -36,7 +36,7 @@
 <img width="526" height="67" alt="image" src="https://github.com/user-attachments/assets/f91a27b8-0522-487d-8d56-a023cba49a13" />
 
 ## After setting the environment, we need to be in "dbs" location to create password file
-## Set Password : Sha234
+## Set Password : "Sha#1234"
 <img width="522" height="101" alt="image" src="https://github.com/user-attachments/assets/bd04d44d-82b1-4fbc-8f6c-71419839bfca" />
 
 ## To verify, if the password file created
