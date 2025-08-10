@@ -12,7 +12,7 @@
 <img width="843" height="402" alt="image" src="https://github.com/user-attachments/assets/28ce1b72-2ed3-429d-9219-4c3ad4c63ec6" />
 
 ## Step 4: After that we create new file on same dbs location, considering database name as 'orcl'. The file name should be "initorcl.ora".
-        And then we need to open that file in Vi Editor.
+##         And then we need to open that file in Vi Editor.
 <img width="452" height="22" alt="image" src="https://github.com/user-attachments/assets/954c0b9c-8fdc-4377-a7fd-8e05bd417882" />
 
 ## Step 5: Once the file opened in Vi Editor, we can now edit the details with some changes regarding the orcl database.
